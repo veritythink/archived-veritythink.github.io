@@ -1,0 +1,22 @@
+name: Build site from old Publii repo
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack bootstrap files
+        run: for z in *bootstrap.zip; do [ -f "$z" ] && unzip -o -q "$z" && rm "$z"; done; true
+      - name: Clone old site
+        run: git clone --depth 1 https://github.com/andrejverity/veritythink.git /tmp/old
+      - name: Build
+        run: python3 tools/build.py /tmp/old .
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Build site from old Publii output" || echo "nothing to commit"
+          git push
