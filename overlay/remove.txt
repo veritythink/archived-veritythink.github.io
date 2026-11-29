@@ -1,0 +1,599 @@
+2011 Cambodia - Graphic of IMO Remote Support Instance.pdf
+About-Field_Papers.pdf
+About-Flowminder.pdf
+Aerial Assessment Report - Mozambique - IDAI - 31-March-2019.pdf
+COI Coordinators Meeting Summary 13-Nov-2011.pdf
+Centre-for-humanitarian-data-Connecting-people-and-data-to-improve-lives_ReliefWeb.pdf
+Common Request Format and Development Sprint - Presentation - 27 April 2012.pdf
+Coordinated_Data_Scramble_History_June-2016.pdf
+Cyber-attack on ICRC_ What we know _ ICRC - Feb 2022.pdf
+Cybersecurity and Humanitarian Organizations - On a Collision Course_ - August 2018.pdf
+Dale-Zak-Humanitarian-Kiosk.pdf
+Data Protection in the Humanitarian Sector - A BlockChain Approach - March 2019.pdf
+Data-Responsibility-The-Centre-for-Humanitarian-Data.pdf
+Dealing with Disasters - Technical Challenges for Mobile Operators - June 2012.pdf
+Decision Makers Taxonomy V1.1 - September 2013.pdf
+Demystifying decisions makers needs in sudden onset emergencies - October 2013.pdf
+Digital Humanitarian Network - History and Today.pdf
+Doing More With Less - OCHA_s Cooperation with the Volunteer Technical Community - 22-March-2011 - FINAL.pdf
+Facebook Disaster Maps - Using Data to Help Communities Recover and Rebuild - Meta - June 2017.pdf
+Ground Truth Solutions - LinkedIn About Page - August 2023.pdf
+Guidance for Collaborating with Formal Humanitarian Orgs.pdf
+Guidance for Collaborating with Volunteer and Technical Communities (VTCs).pdf
+HIC 2.0 Blueprint - 2013 - Draft.pdf
+HR-info-takes-on-a-new-form-ReliefWeb.pdf
+How the UN Used Social Media in Response to Typhoon Pablo (Updated) – Standby Task Force - 2012.pdf
+Humanitarian ICT Forum  HICTF - WayBackMachine Capture of 2017 - taken on 21-September-2023.pdf
+Humanitarianism in the Network Age - OCHA - 2012.pdf
+I scramble. You scramble. We all scramble for Data - June 2016.pdf
+IAEM Award for Libya Crisis Map - NetHope and Partners Win Technology and Innovation Award - 2011.pdf
+IASC Needs Assessment Task Force _ IASC.pdf
+IASC Operational Guidance on Data Responsibility in Humanitarian Action - 2023.pdf
+IASC Transformative Agenda - Chapeau and Compendium.pdf
+IASC Transformative Agenda_ IASC.pdf
+IPOR 9 Concept Note - 2016.pdf
+IPOR explanation graphic - 160223ipor.pdf
+Information Management Technical Working Group - IM-TWG - Philippines - August 2023.pdf
+Introducing the HDX Data Grid_ A way to find and fill data gaps – The Centre for Humanitarian Data - 2019.pdf
+JADE Flier.v2 - 2018.pdf
+Joint and Intersectoral Analysis Framework  JIAF  2 0  3 questions for Herbert Tatham  OCHA APMB - October 2023.pdf
+Libya Crisis Map - 11-July-2011 - WayBackMachine.pdf
+Libya Crisis Map - Summary - 17-May-2011.pdf
+Nurses with tablets and bikers with smartphones join Ebola fight _ Reuters.pdf
+OCHA Graphics Style Book - 2011.pdf
+OCHA agreement with Lonely Planet for Guide and Language books - 2017.pdf
+OCHA-ROAP-Jade-Infographic-2018.pdf
+Our history_The New Humanitarian.pdf
+PDC_UNOCHA_Impact_Needs_Product_M7.5_Indonesia.v4.pdf
+RedHum_offline_WayBack_Machine_2022.pdf
+ReliefWeb Labs - 1 September 2024.pdf
+ReliefWeb Machine Learning Project - 202109.pdf
+SBTF-to-dissolve-Standby-Task-Force.pdf
+Social Media Information Mapping Philippines - 6 December 2012.pdf
+Strategic Framework on Geospatial Information and Services for Disasters - 2018-14 - ECOSOCC Resolution.pdf
+Strategic_Framework_Disasters - UNGGIM - August 2017.pdf
+These are the Humanitarian Decision Makers - September 2013.pdf
+Typhoon Yolanda_ UN Needs Your Help Tagging Crisis Tweets for Disaster Response (Updated) _ iRevolutions - Nov 2013.pdf
+United Nations Geospatial Network  - Committee of Experts on Global Geospatial Information Management - 30 August 2023.pdf
+United Nations and Lonely Planet launch partnership - September 2011.pdf
+What is the Cloud - Andrej Verity - OCHA - January 2011.pdf
+What3Words-Wants-To-Replace-Postcodes-With-Words-For-The-Entire-Globe-HuffPost-UK-Tech.pdf
+media/files/10 Things We Should Know About Each Other- Academics and Humanitarians - September 2021.pdf
+media/files/1823CharlesBabbageandpunchcards.jpg
+media/files/1833falling-stars.png
+media/files/1835MorseCode.jpg
+media/files/1837Telegraph.jpg
+media/files/1842AdaLovelave.jpg
+media/files/1849Glider.jpg
+media/files/1856philadelphiadirectory.jpg
+media/files/1857Soundrecording.jpg
+media/files/1858atlanticcable.jpg
+media/files/1868Typewriter.jpg
+media/files/1878firsttelephonecall.jpg
+media/files/1884punchcardsystem.jpeg
+media/files/1890censustabulating.jpg
+media/files/1896TabulatingMachineCompany.jpg
+media/files/1896Wirelsstelegraph.jpeg
+media/files/1903Firstflight.jpg
+media/files/1904vacuumtube-fleming_valves.jpg
+media/files/1906AMradio.jpg
+media/files/1917DroneAerialTarget.jpg
+media/files/1920sPulsecodeModulation.png
+media/files/1925BellLabs.jpg
+media/files/1927firsttelevision.jpg
+media/files/1928IBMcard.jpeg
+media/files/1932Tauschek_patent_magnetic_drum_memory.jpg
+media/files/1933FMRadio.jpg
+media/files/1935computer.png
+media/files/1937Alec_reeves.jpg
+media/files/1939-XP80.jpg
+media/files/1939Radar.jpg
+media/files/1943PostalCodes.jpg
+media/files/1944HarvardMark1.jpg
+media/files/1945memex.jpg
+media/files/1945satelittecommunication.jpg
+media/files/1946ENIAC.jpg
+media/files/1946MingKwaitypewriter.jpg
+media/files/1946_first_car_phone.jpg
+media/files/1947Debugging.jpg
+media/files/1947Firsttransistor.jpg
+media/files/1949DinersClub.jpeg
+media/files/1949barcode.jpg
+media/files/1951firstRAM.jpg
+media/files/1951firstvideotape.jpg
+media/files/1953FujitatonadoScale.jpg
+media/files/1955AugmentationIntelligence.jpg
+media/files/1955IBM-404.jpg
+media/files/1955U2plane.jpg
+media/files/1956AMPEXvideorecorder.png
+media/files/1956DartmoughWorkshopAI.jpg
+media/files/1956IBM_RAMAC350.jpg
+media/files/1957PlanarTransistor.jpg
+media/files/1957firstdigitalimage.png
+media/files/1958AMEX.png
+media/files/1958CreditCard.jpg
+media/files/1958SCOREsatelitte.jpg
+media/files/1960PLATO.jpg
+media/files/1962AugmentingHumanIntellectPaper.jpg
+media/files/1962SpaceWar.jpg
+media/files/1962Telstarsatellite.jpg
+media/files/1962semiconductorlaser.jpg
+media/files/1963GISpaper.jpg
+media/files/1963HypertextandXanadu.jpeg
+media/files/1963IntergalacticComputerNetwork.jpg
+media/files/1963Syncom2.jpg
+media/files/1963ZIP.jpg
+media/files/1964BASIC.jpg
+media/files/1964CDC_6600.jpg
+media/files/1964Geostationary.gif
+media/files/1965DigitalOpticalStorageSystem.jpg
+media/files/1965INTELSAT_I.jpg
+media/files/1966InformationViaLaser.jpg
+media/files/1967PCMAudio-Sony.jpg
+media/files/1968CaterfoneCase.jpg
+media/files/1969ARPANET.JPG
+media/files/1969DigitalDisplay.jpg
+media/files/1971ComputerSpace.jpg
+media/files/1971Email.jpg
+media/files/1971FirstDigitalAudio.jpg
+media/files/1971Kubak1.jpg
+media/files/1971UNIX.jpg
+media/files/1971_alohanet.jpg
+media/files/1971microprocessor-Intel4004.jpg
+media/files/1972BarCode.jpg
+media/files/1972Cartrivision.jpg
+media/files/1972floppy.jpeg
+media/files/1973-SRI-Packet-Radio-van_1977.jpg
+media/files/1973CommunityMemory.jpg
+media/files/1973FirstCellCall.jpg
+media/files/1973Pennywhistle.jpg
+media/files/1973XeroxAlto.jpg
+media/files/1974Firstbarcode_Wrigleys.jpg
+media/files/1974Hostnames.jpg
+media/files/1975Altair.jpg
+media/files/1975AppleI.jpg
+media/files/1975SonyBetamax.jpg
+media/files/1976Fiveinchdisk.jpg
+media/files/1976VHS.jpg
+media/files/1976_Bill_Gates_Letter_to_Hobbyists_ocr.jpg
+media/files/1977AppleII.jpg
+media/files/1977RSA.jpg
+media/files/1978BulletinBoardSystem.jpg
+media/files/1978LaserDiscJaws.png
+media/files/1978NAVSTAR.jpeg
+media/files/1979GUI_Xerox_Alto.jpg
+media/files/1979SFLovers.jpg
+media/files/1979TheSource_BitsandBytes.jpg
+media/files/1979Visicalc.png
+media/files/1979Wordstar.png
+media/files/1979compactdiscplayer.jpg
+media/files/1979usenetellis_duke.jpg
+media/files/1980DOS_TimPaterson.jpg
+media/files/1980Enquire.jpg
+media/files/1980_quantum_computer.png
+media/files/1981CDROM.jpg
+media/files/1981CSNET_Bulletin1.jpg
+media/files/1981Sony3-5floppy.jpg
+media/files/1981hayes_smartmodem.jpg
+media/files/1983-bill-gates-introduced-windows-1.jpg
+media/files/1983DNS.png
+media/files/1983GNU-manifesto.png
+media/files/1983InternetButton.jpg
+media/files/1983KAL-007.jpg
+media/files/1984PostScript-Laserwriter.jpg
+media/files/1985WELL.jpg
+media/files/1985fsf.png
+media/files/1987MINIX.png
+media/files/1988fiberopticcaableTAT-plaque.png
+media/files/1989NeXt_computer_hosting_WWW.jpg
+media/files/1989WWWProject_screencapture.jpg
+media/files/1989WWW_and_NeXt_server.jpg
+media/files/1989magellan_nav_1000.jpg
+media/files/1990WWW.jpg
+media/files/1991Linux.jpg
+media/files/1991_battery.jpg
+media/files/1991python.jpg
+media/files/1992PDF.png
+media/files/1992SMS.jpg
+media/files/1993AOLdisk.jpg
+media/files/1993CERNmemoWWW.jpg
+media/files/1993Mosaic.jpeg
+media/files/1993Webcam.jpg
+media/files/1993mp3-field-test-1992.jpg
+media/files/1994-shors_algorithm.png
+media/files/1994URL.jpg
+media/files/1994Yahoo.png
+media/files/1994_qrcode.jpg
+media/files/1994bluetooth.jpg
+media/files/1994cyberia.png
+media/files/1994weblog_cropped.jpg
+media/files/1995Wiki.jpg
+media/files/1995_Netscape_Navigator_2_Screenshot.png
+media/files/1995craigslist.jpg
+media/files/1996Deepblue.jpg
+media/files/1996Email.jpeg
+media/files/1996Internet_Archive.png
+media/files/1996PageRank_BackRub.jpg
+media/files/1996curl-logo.png
+media/files/1997SixDegrees.jpg
+media/files/1997Wifi.png
+media/files/1997eink.jpg
+media/files/1998Iridium.jpg
+media/files/1998_quantum_computer_2019.jpg
+media/files/1999Blogger.png
+media/files/1999Napster.png
+media/files/1999RSSNetscape.gif
+media/files/2000DoS.jpg
+media/files/2001Wikipedia.jpg
+media/files/2004Podcasting.jpg
+media/files/2005_GoogleEarth.jpg
+media/files/2006Crowdsourcing.jpg
+media/files/2007iPhone.jpg
+media/files/2010Cloudcomputing.jpg
+media/files/2012AlexNet.jpg
+media/files/2016Bitcoin.jpg
+media/files/2019Starlink.jpg
+media/files/2022ChatGPT.jpg
+media/files/2024MCP.png
+media/files/2025-Bad-Bot-Report_Imperva.jpg
+media/files/2025-Bad-Bot-Report_Imperva_2.jpg
+media/files/2025vibecoding.jpg
+media/files/7 Long-Term trends in International Disaster Response - November 2018.pdf
+media/files/About DHA FTS - Donor Information Packet - on ReliefWeb - 2000.pdf
+media/files/About Doughnut Economics, Technology and Humanitarian Crises - October 2021.pdf
+media/files/Artificial Intelligence Applied to Unmanned Aerial Vehicles And its Impact on Humanitarian Action - May 2020.pdf
+media/files/Artificial Intelligence Principles for Vulnerable Populations in Humanitarian Contexts - Jan 2020.pdf
+media/files/BlockChain for the Humanitarian Sector - Future Opportunities - November 2016.pdf
+media/files/Chatbots in the humanitarian field - Concepts Uses and Shortfalls - May 2019.pdf
+media/files/Crowd-Sourced Reviews of Aid Delivery - A Distant Dream or a Soon-To-Be Reality - December 2017.pdf
+media/files/Cybersecurity and Humanitarian Organizations - On a Collision Course_ - August 2018.pdf
+media/files/Data Protection in the Humanitarian Sector - A BlockChain Approach - March 2019.pdf
+media/files/Data and Security Responsibilities of the Individual Humanitarian - June 2023.pdf
+media/files/Decision Makers Taxonomy V1.1.pdf
+media/files/Demystifying Quantum Computing for the Humanitarian Sector - Dec2019.pdf
+media/files/Disaster Relief 2.0 - The Future of Information Sharing in Humanitarian Emergencies - 20 March 2011 - Copy.pdf
+media/files/Fostering the Right Workspace- Strategic Considerations for the Humanitarian Sector - Oct 2018.pdf
+media/files/Generative AI for Humanitarians - September 2023.pdf
+media/files/Guidance for Collaborating with Formal Humanitarian Orgs - September 2013.pdf
+media/files/Guidance for Collaborating with Volunteer and Technical Communities (V&TCs) - August 2012.pdf
+media/files/Guidance for Developing a Local Digital Response Network - Phillips and Verity - 2016.pdf
+media/files/Guidance for Incorporating Big Data into Humanitarian Operations - 2015 - web version.pdf
+media/files/Guidance for the Calculating Humanitarian Data Collection Costs - April 2021.pdf
+media/files/HIC Iraq  Assessments Database - 2003.pdf
+media/files/Hashtag_Standards_For_Emergencies_OCHA_Think_Brief_October_2014.pdf
+media/files/How Earth Observation Can Enable Anticipatory Action in Humanitarian Crises - October 2022.pdf
+media/files/Humanitarian Blockchain - Inventory and Recommendations - August 2022.pdf
+media/files/Humanitarian Response_ the Philippines - WayBackMachine.pdf
+media/files/Humanitarian_IM_Research_How_to_work_together_July2015.pdf
+media/files/Humanitarian_Information_Management_Failures_Survey_Report_May_2016.pdf
+media/files/Identifying places - Improving data connectivity through unique identifiers  - October 2022.pdf
+media/files/If AI Can Do It Better, Why Am I Still Here - Humanitarian Expertise in the AI Era - September 2026.pdf
+media/files/Impact Evaluation Framework - Sept 2013.pdf
+media/files/Leading and Managing Remote Teams - Including Specifics for Disaster Response Teams - October 2021.pdf
+media/files/Mis & Disinformation - Handling the 21st Century Challenge.pdf
+media/files/Mitigating physical risk posed by (education) technology - To children in displacement situations - March 2022.pdf
+media/files/Mitigating physical risk posed by technology - To responders in volatile situations - March 2022.pdf
+media/files/No-Code for Emergency Response & Coordination - August 2021.pdf
+media/files/OCHA_Crowdfunding_for_Emergencies_ThinkBrief_August_2015.pdf
+media/files/PCodes - HCIC - Feb 2000.pdf
+media/files/PDC_UNOCHA_Impact_Needs_Product_M7.5_Indonesia.v4.pdf
+media/files/Protecting Workers from Cyberbullying within Digital Humanitarian Response - May 2021.pdf
+media/files/Resources for Situational Awareness in Humanitarian Emergencies - An Overview - March 2019.pdf
+media/files/Rwanda - WHO Health Information System -1994 - original size.pdf
+media/files/TechMilestones200Years-1200x1200_72dpi.jpg
+media/files/Technological Milestones of the Past 200 Years - History - verity-think - 11 October 2025.pdf
+media/files/Technological Milestones of the Past 200 Years - History - verity-think - 2-Aug-2025.pdf
+media/files/Technological Milestones of the Past 200 Years - History - verity-think - 23 August 2025.pdf
+media/files/Technological Milestones of the Past 200 Years - History - verity-think - 23 November 2025.pdf
+media/files/Technological Milestones of the Past 200 Years - History - verity-think - 25 October 2025.pdf
+media/files/Technological Milestones of the Past 200 Years - History - verity-think - 3 November 2025.pdf
+media/files/The 21st Century Humanitarian Information Manager - May 2021.pdf
+media/files/The Humanitarian Sector & Digital Identity - Are We Affecting Refugee's Self-Identities - September 2022.pdf
+media/files/UNHCR - biometrics - Afghan _recyclers_ under scrutiny of new technology - 2002.pdf
+media/files/United Nations Rwanda Emergency Office Humanitarian Situation Reports -1994.pdf
+media/files/United Nations in the Philippines - from WayBackMachine.pdf
+media/files/Volunteer Management - Consideration for working with volunteers - September 2013.pdf
+media/files/Where Technology Meets Ethics - The Humanitarian Principles and Their Problematic Relationship to Technology - September 2022.pdf
+media/posts/1/PEI-Beach-Swim-2019.jpg
+media/posts/1/responsive/PEI-Beach-Swim-2019-2xl.jpg
+media/posts/1/responsive/PEI-Beach-Swim-2019-lg.jpg
+media/posts/1/responsive/PEI-Beach-Swim-2019-md.jpg
+media/posts/1/responsive/PEI-Beach-Swim-2019-sm.jpg
+media/posts/1/responsive/PEI-Beach-Swim-2019-xl.jpg
+media/posts/1/responsive/PEI-Beach-Swim-2019-xs.jpg
+media/posts/10/Identifying-places-Improving-data-connectivity-through-unique-identifiers-October-2022-2.jpg
+media/posts/10/responsive/Identifying-places-Improving-data-connectivity-through-unique-identifiers-October-2022-2-2xl.jpg
+media/posts/10/responsive/Identifying-places-Improving-data-connectivity-through-unique-identifiers-October-2022-2-md.jpg
+media/posts/10/responsive/Identifying-places-Improving-data-connectivity-through-unique-identifiers-October-2022-2-xl.jpg
+media/posts/10/responsive/Identifying-places-Improving-data-connectivity-through-unique-identifiers-October-2022-2-xs.jpg
+media/posts/11/Where-Technology-Meets-Ethics-The-Humanitarian-Principles-and-Their-Problematic-Relationship-to-Technology-September-2022-2.jpeg
+media/posts/11/responsive/Where-Technology-Meets-Ethics-The-Humanitarian-Principles-and-Their-Problematic-Relationship-to-Technology-September-2022-2-2xl.jpeg
+media/posts/11/responsive/Where-Technology-Meets-Ethics-The-Humanitarian-Principles-and-Their-Problematic-Relationship-to-Technology-September-2022-2-md.jpeg
+media/posts/11/responsive/Where-Technology-Meets-Ethics-The-Humanitarian-Principles-and-Their-Problematic-Relationship-to-Technology-September-2022-2-xl.jpeg
+media/posts/11/responsive/Where-Technology-Meets-Ethics-The-Humanitarian-Principles-and-Their-Problematic-Relationship-to-Technology-September-2022-2-xs.jpeg
+media/posts/12/The-Humanitarian-Sector-and-Digital-Identity-Are-We-Affecting-Refugees-Self-Identities-September-2022-2.png
+media/posts/12/responsive/The-Humanitarian-Sector-and-Digital-Identity-Are-We-Affecting-Refugees-Self-Identities-September-2022-2-2xl.png
+media/posts/12/responsive/The-Humanitarian-Sector-and-Digital-Identity-Are-We-Affecting-Refugees-Self-Identities-September-2022-2-md.png
+media/posts/12/responsive/The-Humanitarian-Sector-and-Digital-Identity-Are-We-Affecting-Refugees-Self-Identities-September-2022-2-xl.png
+media/posts/12/responsive/The-Humanitarian-Sector-and-Digital-Identity-Are-We-Affecting-Refugees-Self-Identities-September-2022-2-xs.png
+media/posts/13/Humanitarian-Blockchain-Inventory-and-Recommendations-August-2022-3.png
+media/posts/13/responsive/Humanitarian-Blockchain-Inventory-and-Recommendations-August-2022-3-2xl.png
+media/posts/13/responsive/Humanitarian-Blockchain-Inventory-and-Recommendations-August-2022-3-md.png
+media/posts/13/responsive/Humanitarian-Blockchain-Inventory-and-Recommendations-August-2022-3-xl.png
+media/posts/13/responsive/Humanitarian-Blockchain-Inventory-and-Recommendations-August-2022-3-xs.png
+media/posts/14/A-Decade-Later-Reflecting-on-Disaster-Relief-2.0-June-2022-2.PNG
+media/posts/14/responsive/A-Decade-Later-Reflecting-on-Disaster-Relief-2.0-June-2022-2-2xl.PNG
+media/posts/14/responsive/A-Decade-Later-Reflecting-on-Disaster-Relief-2.0-June-2022-2-md.PNG
+media/posts/14/responsive/A-Decade-Later-Reflecting-on-Disaster-Relief-2.0-June-2022-2-xl.PNG
+media/posts/14/responsive/A-Decade-Later-Reflecting-on-Disaster-Relief-2.0-June-2022-2-xs.PNG
+media/posts/15/Mitigating-physical-risk-posed-by-education-technology-To-children-in-displacement-situations-March-2022-2.png
+media/posts/15/responsive/Mitigating-physical-risk-posed-by-education-technology-To-children-in-displacement-situations-March-2022-2-2xl.png
+media/posts/15/responsive/Mitigating-physical-risk-posed-by-education-technology-To-children-in-displacement-situations-March-2022-2-md.png
+media/posts/15/responsive/Mitigating-physical-risk-posed-by-education-technology-To-children-in-displacement-situations-March-2022-2-xl.png
+media/posts/15/responsive/Mitigating-physical-risk-posed-by-education-technology-To-children-in-displacement-situations-March-2022-2-xs.png
+media/posts/16/Mitigating-physical-risk-posed-by-technology-To-responders-in-volatile-situations-2.png
+media/posts/16/responsive/Mitigating-physical-risk-posed-by-technology-To-responders-in-volatile-situations-2-2xl.png
+media/posts/16/responsive/Mitigating-physical-risk-posed-by-technology-To-responders-in-volatile-situations-2-md.png
+media/posts/16/responsive/Mitigating-physical-risk-posed-by-technology-To-responders-in-volatile-situations-2-xl.png
+media/posts/16/responsive/Mitigating-physical-risk-posed-by-technology-To-responders-in-volatile-situations-2-xs.png
+media/posts/17/Mis-and-Disinformation-Handling-the-21st-Century-Challenge-in-the-Humanitarian-Sector-February-2022-sm-2.png
+media/posts/17/responsive/Mis-and-Disinformation-Handling-the-21st-Century-Challenge-in-the-Humanitarian-Sector-February-2022-sm-2-2xl.png
+media/posts/17/responsive/Mis-and-Disinformation-Handling-the-21st-Century-Challenge-in-the-Humanitarian-Sector-February-2022-sm-2-md.png
+media/posts/17/responsive/Mis-and-Disinformation-Handling-the-21st-Century-Challenge-in-the-Humanitarian-Sector-February-2022-sm-2-xl.png
+media/posts/17/responsive/Mis-and-Disinformation-Handling-the-21st-Century-Challenge-in-the-Humanitarian-Sector-February-2022-sm-2-xs.png
+media/posts/18/Leading_and_Managing_Remote_Teams_-_Including_Specifics_for_Disaster_Response_Teams_-_October_2021-2.png
+media/posts/18/responsive/Leading_and_Managing_Remote_Teams_-_Including_Specifics_for_Disaster_Response_Teams_-_October_2021-2-2xl.png
+media/posts/18/responsive/Leading_and_Managing_Remote_Teams_-_Including_Specifics_for_Disaster_Response_Teams_-_October_2021-2-md.png
+media/posts/18/responsive/Leading_and_Managing_Remote_Teams_-_Including_Specifics_for_Disaster_Response_Teams_-_October_2021-2-xl.png
+media/posts/18/responsive/Leading_and_Managing_Remote_Teams_-_Including_Specifics_for_Disaster_Response_Teams_-_October_2021-2-xs.png
+media/posts/19/About-Doughnut-Economics-Technology-and-Humanitarian-Crises-October-2021-2.png
+media/posts/19/responsive/About-Doughnut-Economics-Technology-and-Humanitarian-Crises-October-2021-2-2xl.png
+media/posts/19/responsive/About-Doughnut-Economics-Technology-and-Humanitarian-Crises-October-2021-2-md.png
+media/posts/19/responsive/About-Doughnut-Economics-Technology-and-Humanitarian-Crises-October-2021-2-xl.png
+media/posts/19/responsive/About-Doughnut-Economics-Technology-and-Humanitarian-Crises-October-2021-2-xs.png
+media/posts/2/Andrej-HNPW-2023.jpg
+media/posts/2/responsive/Andrej-HNPW-2023-2xl.jpg
+media/posts/2/responsive/Andrej-HNPW-2023-lg.jpg
+media/posts/2/responsive/Andrej-HNPW-2023-md.jpg
+media/posts/2/responsive/Andrej-HNPW-2023-sm.jpg
+media/posts/2/responsive/Andrej-HNPW-2023-xl.jpg
+media/posts/2/responsive/Andrej-HNPW-2023-xs.jpg
+media/posts/20/No-Code_for_Emergency_Response___Coordination_-_August_2021-2.png
+media/posts/20/responsive/No-Code_for_Emergency_Response___Coordination_-_August_2021-2-2xl.png
+media/posts/20/responsive/No-Code_for_Emergency_Response___Coordination_-_August_2021-2-md.png
+media/posts/20/responsive/No-Code_for_Emergency_Response___Coordination_-_August_2021-2-xl.png
+media/posts/20/responsive/No-Code_for_Emergency_Response___Coordination_-_August_2021-2-xs.png
+media/posts/21/10_Things_We_Should_Know_About_Each_Other-_Academics_and_Humanitarians_-_September_2021-3.png
+media/posts/21/responsive/10_Things_We_Should_Know_About_Each_Other-_Academics_and_Humanitarians_-_September_2021-3-2xl.png
+media/posts/21/responsive/10_Things_We_Should_Know_About_Each_Other-_Academics_and_Humanitarians_-_September_2021-3-md.png
+media/posts/21/responsive/10_Things_We_Should_Know_About_Each_Other-_Academics_and_Humanitarians_-_September_2021-3-xl.png
+media/posts/21/responsive/10_Things_We_Should_Know_About_Each_Other-_Academics_and_Humanitarians_-_September_2021-3-xs.png
+media/posts/22/Protecting_Workers_from_Cyberbullying_within_Digital_Humanitarian_Response_-_May_2021-2.png
+media/posts/22/responsive/Protecting_Workers_from_Cyberbullying_within_Digital_Humanitarian_Response_-_May_2021-2-2xl.png
+media/posts/22/responsive/Protecting_Workers_from_Cyberbullying_within_Digital_Humanitarian_Response_-_May_2021-2-md.png
+media/posts/22/responsive/Protecting_Workers_from_Cyberbullying_within_Digital_Humanitarian_Response_-_May_2021-2-xl.png
+media/posts/22/responsive/Protecting_Workers_from_Cyberbullying_within_Digital_Humanitarian_Response_-_May_2021-2-xs.png
+media/posts/23/The-21st-Century-Humanitarian-Information-Manager-Cover-May-2021-2.jpg
+media/posts/23/responsive/The-21st-Century-Humanitarian-Information-Manager-Cover-May-2021-2-2xl.jpg
+media/posts/23/responsive/The-21st-Century-Humanitarian-Information-Manager-Cover-May-2021-2-md.jpg
+media/posts/23/responsive/The-21st-Century-Humanitarian-Information-Manager-Cover-May-2021-2-xl.jpg
+media/posts/23/responsive/The-21st-Century-Humanitarian-Information-Manager-Cover-May-2021-2-xs.jpg
+media/posts/24/Guidance_for_the_Calculating_Humanitarian_Data_Collection_Costs_-_April_2021-2.png
+media/posts/24/responsive/Guidance_for_the_Calculating_Humanitarian_Data_Collection_Costs_-_April_2021-2-2xl.png
+media/posts/24/responsive/Guidance_for_the_Calculating_Humanitarian_Data_Collection_Costs_-_April_2021-2-md.png
+media/posts/24/responsive/Guidance_for_the_Calculating_Humanitarian_Data_Collection_Costs_-_April_2021-2-xl.png
+media/posts/24/responsive/Guidance_for_the_Calculating_Humanitarian_Data_Collection_Costs_-_April_2021-2-xs.png
+media/posts/25/Artifical_Intelligence_Applied_to_Unmanned_Aerial_Vehicles_And_its_Impact_on_Humanitarian_Action_-_May_2020-2.png
+media/posts/25/responsive/Artifical_Intelligence_Applied_to_Unmanned_Aerial_Vehicles_And_its_Impact_on_Humanitarian_Action_-_May_2020-2-2xl.png
+media/posts/25/responsive/Artifical_Intelligence_Applied_to_Unmanned_Aerial_Vehicles_And_its_Impact_on_Humanitarian_Action_-_May_2020-2-md.png
+media/posts/25/responsive/Artifical_Intelligence_Applied_to_Unmanned_Aerial_Vehicles_And_its_Impact_on_Humanitarian_Action_-_May_2020-2-xl.png
+media/posts/25/responsive/Artifical_Intelligence_Applied_to_Unmanned_Aerial_Vehicles_And_its_Impact_on_Humanitarian_Action_-_May_2020-2-xs.png
+media/posts/26/Artificial_Intelligence_Principles_for_Vulnerable_Populations_in_Humanitarian_Contexts_-_Jan_2020_pdf-sm-2.jpg
+media/posts/26/responsive/Artificial_Intelligence_Principles_for_Vulnerable_Populations_in_Humanitarian_Contexts_-_Jan_2020_pdf-sm-2-2xl.jpg
+media/posts/26/responsive/Artificial_Intelligence_Principles_for_Vulnerable_Populations_in_Humanitarian_Contexts_-_Jan_2020_pdf-sm-2-md.jpg
+media/posts/26/responsive/Artificial_Intelligence_Principles_for_Vulnerable_Populations_in_Humanitarian_Contexts_-_Jan_2020_pdf-sm-2-xl.jpg
+media/posts/26/responsive/Artificial_Intelligence_Principles_for_Vulnerable_Populations_in_Humanitarian_Contexts_-_Jan_2020_pdf-sm-2-xs.jpg
+media/posts/27/Demystifying_Quantum_Computing_for_the_Humanitarian_Sector_-_Dec2019_pdf-sm-2.png
+media/posts/27/responsive/Demystifying_Quantum_Computing_for_the_Humanitarian_Sector_-_Dec2019_pdf-sm-2-2xl.png
+media/posts/27/responsive/Demystifying_Quantum_Computing_for_the_Humanitarian_Sector_-_Dec2019_pdf-sm-2-md.png
+media/posts/27/responsive/Demystifying_Quantum_Computing_for_the_Humanitarian_Sector_-_Dec2019_pdf-sm-2-xl.png
+media/posts/27/responsive/Demystifying_Quantum_Computing_for_the_Humanitarian_Sector_-_Dec2019_pdf-sm-2-xs.png
+media/posts/28/cybersecurity-august2018-sm-2.png
+media/posts/28/responsive/cybersecurity-august2018-sm-2-2xl.png
+media/posts/28/responsive/cybersecurity-august2018-sm-2-md.png
+media/posts/28/responsive/cybersecurity-august2018-sm-2-xl.png
+media/posts/28/responsive/cybersecurity-august2018-sm-2-xs.png
+media/posts/29/Chatbots-in-the-humanitarian-field-Concepts-Uses-and-Shortfalls-May-2019-2.png
+media/posts/29/responsive/Chatbots-in-the-humanitarian-field-Concepts-Uses-and-Shortfalls-May-2019-2-2xl.png
+media/posts/29/responsive/Chatbots-in-the-humanitarian-field-Concepts-Uses-and-Shortfalls-May-2019-2-md.png
+media/posts/29/responsive/Chatbots-in-the-humanitarian-field-Concepts-Uses-and-Shortfalls-May-2019-2-xl.png
+media/posts/29/responsive/Chatbots-in-the-humanitarian-field-Concepts-Uses-and-Shortfalls-May-2019-2-xs.png
+media/posts/3/552093429.595519.jpg
+media/posts/3/responsive/552093429.595519-2xl.jpg
+media/posts/3/responsive/552093429.595519-md.jpg
+media/posts/3/responsive/552093429.595519-sm.jpg
+media/posts/3/responsive/552093429.595519-xl.jpg
+media/posts/3/responsive/552093429.595519-xs.jpg
+media/posts/30/fostering-workplace-sm-2.png
+media/posts/30/responsive/fostering-workplace-sm-2-2xl.png
+media/posts/30/responsive/fostering-workplace-sm-2-md.png
+media/posts/30/responsive/fostering-workplace-sm-2-xl.png
+media/posts/30/responsive/fostering-workplace-sm-2-xs.png
+media/posts/31/blockchainapproach-sm-2.png
+media/posts/31/responsive/blockchainapproach-sm-2-2xl.png
+media/posts/31/responsive/blockchainapproach-sm-2-md.png
+media/posts/31/responsive/blockchainapproach-sm-2-sm.png
+media/posts/31/responsive/blockchainapproach-sm-2-xl.png
+media/posts/31/responsive/blockchainapproach-sm-2-xs.png
+media/posts/32/responsive/situatonal-sm-2-2xl.png
+media/posts/32/responsive/situatonal-sm-2-md.png
+media/posts/32/responsive/situatonal-sm-2-xl.png
+media/posts/32/responsive/situatonal-sm-2-xs.png
+media/posts/32/situatonal-sm-2.png
+media/posts/33/responsive/sovereignty-sm-2-2xl.png
+media/posts/33/responsive/sovereignty-sm-2-md.png
+media/posts/33/responsive/sovereignty-sm-2-xl.png
+media/posts/33/responsive/sovereignty-sm-2-xs.png
+media/posts/33/sovereignty-sm-2.png
+media/posts/34/crowd-sourced-aid-delivery-sm-2.png
+media/posts/34/responsive/crowd-sourced-aid-delivery-sm-2-2xl.png
+media/posts/34/responsive/crowd-sourced-aid-delivery-sm-2-md.png
+media/posts/34/responsive/crowd-sourced-aid-delivery-sm-2-xl.png
+media/posts/34/responsive/crowd-sourced-aid-delivery-sm-2-xs.png
+media/posts/35/blockchain-humanitarian-sector-sm-2.png
+media/posts/35/responsive/blockchain-humanitarian-sector-sm-2-2xl.png
+media/posts/35/responsive/blockchain-humanitarian-sector-sm-2-md.png
+media/posts/35/responsive/blockchain-humanitarian-sector-sm-2-xl.png
+media/posts/35/responsive/blockchain-humanitarian-sector-sm-2-xs.png
+media/posts/36/HumanitarianIM_failure_500-sm-2.png
+media/posts/36/responsive/HumanitarianIM_failure_500-sm-2-2xl.png
+media/posts/36/responsive/HumanitarianIM_failure_500-sm-2-md.png
+media/posts/36/responsive/HumanitarianIM_failure_500-sm-2-xl.png
+media/posts/36/responsive/HumanitarianIM_failure_500-sm-2-xs.png
+media/posts/37/Guidance-for-Incorporating-Big-Data-Into-Humanitarian-Operations-September-2015-2.png
+media/posts/37/responsive/Guidance-for-Incorporating-Big-Data-Into-Humanitarian-Operations-September-2015-2-2xl.png
+media/posts/37/responsive/Guidance-for-Incorporating-Big-Data-Into-Humanitarian-Operations-September-2015-2-md.png
+media/posts/37/responsive/Guidance-for-Incorporating-Big-Data-Into-Humanitarian-Operations-September-2015-2-xl.png
+media/posts/37/responsive/Guidance-for-Incorporating-Big-Data-Into-Humanitarian-Operations-September-2015-2-xs.png
+media/posts/38/Humanitarian-Research-2025-sm-2.jpg
+media/posts/38/responsive/Humanitarian-Research-2025-sm-2-2xl.jpg
+media/posts/38/responsive/Humanitarian-Research-2025-sm-2-md.jpg
+media/posts/38/responsive/Humanitarian-Research-2025-sm-2-xl.jpg
+media/posts/38/responsive/Humanitarian-Research-2025-sm-2-xs.jpg
+media/posts/39/DM_Taxonomy_Snapshot-sm-2.png
+media/posts/39/responsive/DM_Taxonomy_Snapshot-sm-2-2xl.png
+media/posts/39/responsive/DM_Taxonomy_Snapshot-sm-2-md.png
+media/posts/39/responsive/DM_Taxonomy_Snapshot-sm-2-xl.png
+media/posts/39/responsive/DM_Taxonomy_Snapshot-sm-2-xs.png
+media/posts/4/responsive/Andrej-PhilippinesOffice-BlankandWhite-2xl.jpg
+media/posts/4/responsive/Andrej-PhilippinesOffice-BlankandWhite-lg.jpg
+media/posts/4/responsive/Andrej-PhilippinesOffice-BlankandWhite-md.jpg
+media/posts/4/responsive/Andrej-PhilippinesOffice-BlankandWhite-sm.jpg
+media/posts/4/responsive/Andrej-PhilippinesOffice-BlankandWhite-xl.jpg
+media/posts/40/Field-Based-Decision-Makers-Information-Needs-2.png
+media/posts/40/responsive/Field-Based-Decision-Makers-Information-Needs-2-2xl.png
+media/posts/40/responsive/Field-Based-Decision-Makers-Information-Needs-2-md.png
+media/posts/40/responsive/Field-Based-Decision-Makers-Information-Needs-2-xl.png
+media/posts/40/responsive/Field-Based-Decision-Makers-Information-Needs-2-xs.png
+media/posts/41/Crowdfunding_for_emergencies-2.jpg
+media/posts/41/responsive/Crowdfunding_for_emergencies-2-2xl.jpg
+media/posts/41/responsive/Crowdfunding_for_emergencies-2-md.jpg
+media/posts/41/responsive/Crowdfunding_for_emergencies-2-xl.jpg
+media/posts/41/responsive/Crowdfunding_for_emergencies-2-xs.jpg
+media/posts/42/Hashtag_Standards_for_Emergencies_OCHA-2.jpg
+media/posts/42/responsive/Hashtag_Standards_for_Emergencies_OCHA-2-2xl.jpg
+media/posts/42/responsive/Hashtag_Standards_for_Emergencies_OCHA-2-md.jpg
+media/posts/42/responsive/Hashtag_Standards_for_Emergencies_OCHA-2-xl.jpg
+media/posts/42/responsive/Hashtag_Standards_for_Emergencies_OCHA-2-xs.jpg
+media/posts/46/Guidance-for-Developing-a-Local-Digital-Response-Network-Phillips-and-Verity-2016-2.png
+media/posts/46/responsive/Guidance-for-Developing-a-Local-Digital-Response-Network-Phillips-and-Verity-2016-2-2xl.png
+media/posts/46/responsive/Guidance-for-Developing-a-Local-Digital-Response-Network-Phillips-and-Verity-2016-2-md.png
+media/posts/46/responsive/Guidance-for-Developing-a-Local-Digital-Response-Network-Phillips-and-Verity-2016-2-xl.png
+media/posts/46/responsive/Guidance-for-Developing-a-Local-Digital-Response-Network-Phillips-and-Verity-2016-2-xs.png
+media/posts/47/Impact-Evaluation-Framework-Sept-2013-2.png
+media/posts/47/responsive/Impact-Evaluation-Framework-Sept-2013-2-2xl.png
+media/posts/47/responsive/Impact-Evaluation-Framework-Sept-2013-2-md.png
+media/posts/47/responsive/Impact-Evaluation-Framework-Sept-2013-2-xl.png
+media/posts/47/responsive/Impact-Evaluation-Framework-Sept-2013-2-xs.png
+media/posts/48/Volunteer-Management-Consideration-for-working-with-volunteers-September-2013-2.png
+media/posts/48/responsive/Volunteer-Management-Consideration-for-working-with-volunteers-September-2013-2-2xl.png
+media/posts/48/responsive/Volunteer-Management-Consideration-for-working-with-volunteers-September-2013-2-md.png
+media/posts/48/responsive/Volunteer-Management-Consideration-for-working-with-volunteers-September-2013-2-xl.png
+media/posts/48/responsive/Volunteer-Management-Consideration-for-working-with-volunteers-September-2013-2-xs.png
+media/posts/49/Guidance-for-Collaborating-with-Formal-Humanitarian-Orgs-September-2013-2.png
+media/posts/49/responsive/Guidance-for-Collaborating-with-Formal-Humanitarian-Orgs-September-2013-2-2xl.png
+media/posts/49/responsive/Guidance-for-Collaborating-with-Formal-Humanitarian-Orgs-September-2013-2-md.png
+media/posts/49/responsive/Guidance-for-Collaborating-with-Formal-Humanitarian-Orgs-September-2013-2-xl.png
+media/posts/49/responsive/Guidance-for-Collaborating-with-Formal-Humanitarian-Orgs-September-2013-2-xs.png
+media/posts/5/Cover-Optimizing-Data-for-AI-Chatbots-January-2026-2.jpg
+media/posts/5/responsive/Cover-Optimizing-Data-for-AI-Chatbots-January-2026-2-2xl.jpg
+media/posts/5/responsive/Cover-Optimizing-Data-for-AI-Chatbots-January-2026-2-md.jpg
+media/posts/5/responsive/Cover-Optimizing-Data-for-AI-Chatbots-January-2026-2-xl.jpg
+media/posts/5/responsive/Cover-Optimizing-Data-for-AI-Chatbots-January-2026-2-xs.jpg
+media/posts/50/Guidance-for-Collaborating-with-Volunteer-and-Technical-Communities-VandTCs-August-2012-2.png
+media/posts/50/responsive/Guidance-for-Collaborating-with-Volunteer-and-Technical-Communities-VandTCs-August-2012-2-2xl.png
+media/posts/50/responsive/Guidance-for-Collaborating-with-Volunteer-and-Technical-Communities-VandTCs-August-2012-2-md.png
+media/posts/50/responsive/Guidance-for-Collaborating-with-Volunteer-and-Technical-Communities-VandTCs-August-2012-2-xl.png
+media/posts/50/responsive/Guidance-for-Collaborating-with-Volunteer-and-Technical-Communities-VandTCs-August-2012-2-xs.png
+media/posts/55/Only-Human-in-the-Room-front-cover-3.jpg
+media/posts/55/Only-Human-in-the-Room-front-cover.jpg
+media/posts/55/responsive/Only-Human-in-the-Room-front-cover-2xl.jpg
+media/posts/55/responsive/Only-Human-in-the-Room-front-cover-3-2xl.jpg
+media/posts/55/responsive/Only-Human-in-the-Room-front-cover-3-md.jpg
+media/posts/55/responsive/Only-Human-in-the-Room-front-cover-3-sm.jpg
+media/posts/55/responsive/Only-Human-in-the-Room-front-cover-3-xl.jpg
+media/posts/55/responsive/Only-Human-in-the-Room-front-cover-3-xs.jpg
+media/posts/55/responsive/Only-Human-in-the-Room-front-cover-lg.jpg
+media/posts/55/responsive/Only-Human-in-the-Room-front-cover-md.jpg
+media/posts/55/responsive/Only-Human-in-the-Room-front-cover-xl.jpg
+media/posts/55/responsive/Only-Human-in-the-Room-front-cover-xs.jpg
+media/posts/56/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026-2.jpg
+media/posts/56/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026.jpg
+media/posts/56/responsive/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026-2-2xl.jpg
+media/posts/56/responsive/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026-2-md.jpg
+media/posts/56/responsive/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026-2-sm.jpg
+media/posts/56/responsive/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026-2-xl.jpg
+media/posts/56/responsive/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026-2-xs.jpg
+media/posts/56/responsive/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026-2xl.jpg
+media/posts/56/responsive/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026-lg.jpg
+media/posts/56/responsive/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026-md.jpg
+media/posts/56/responsive/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026-xl.jpg
+media/posts/56/responsive/Getting-Past-the-Hype-Navigating-the-Future-of-Humanitarian-Innovation-August-2026-xs.jpg
+media/posts/57/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-2.jpg
+media/posts/57/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-4.jpg
+media/posts/57/responsive/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-2-2xl.jpg
+media/posts/57/responsive/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-2-lg.jpg
+media/posts/57/responsive/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-2-md.jpg
+media/posts/57/responsive/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-2-xl.jpg
+media/posts/57/responsive/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-2-xs.jpg
+media/posts/57/responsive/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-4-2xl.jpg
+media/posts/57/responsive/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-4-md.jpg
+media/posts/57/responsive/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-4-sm.jpg
+media/posts/57/responsive/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-4-xl.jpg
+media/posts/57/responsive/Humanity-in-the-Loop-Principled-AI-Adaptation-for-Humanitarian-Organizations-September-2026-4-xs.jpg
+media/posts/58/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026-2.jpg
+media/posts/58/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026.jpg
+media/posts/58/responsive/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026-2-2xl.jpg
+media/posts/58/responsive/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026-2-md.jpg
+media/posts/58/responsive/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026-2-sm.jpg
+media/posts/58/responsive/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026-2-xl.jpg
+media/posts/58/responsive/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026-2-xs.jpg
+media/posts/58/responsive/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026-2xl.jpg
+media/posts/58/responsive/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026-lg.jpg
+media/posts/58/responsive/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026-md.jpg
+media/posts/58/responsive/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026-xl.jpg
+media/posts/58/responsive/If-AI-Can-Do-It-Better-Why-Am-I-Still-Here-Humanitarian-Expertise-in-the-AI-Era-September-2026-xs.jpg
+media/posts/59/Workshop_banner_November_2026.jpeg
+media/posts/59/responsive/Workshop_banner_November_2026-2xl.jpeg
+media/posts/59/responsive/Workshop_banner_November_2026-lg.jpeg
+media/posts/59/responsive/Workshop_banner_November_2026-md.jpeg
+media/posts/59/responsive/Workshop_banner_November_2026-sm.jpeg
+media/posts/59/responsive/Workshop_banner_November_2026-xl.jpeg
+media/posts/59/responsive/Workshop_banner_November_2026-xs.jpeg
+media/posts/7/Generative-AI-for-Humanitarians-cover-September-2023.png
+media/posts/7/responsive/Generative-AI-for-Humanitarians-cover-September-2023-2xl.png
+media/posts/7/responsive/Generative-AI-for-Humanitarians-cover-September-2023-md.png
+media/posts/7/responsive/Generative-AI-for-Humanitarians-cover-September-2023-xl.png
+media/posts/7/responsive/Generative-AI-for-Humanitarians-cover-September-2023-xs.png
+media/posts/8/Data-and-Security-Responsibilities-of-the-Individual-Humanitarian-June-2023.png
+media/posts/8/responsive/Data-and-Security-Responsibilities-of-the-Individual-Humanitarian-June-2023-2xl.png
+media/posts/8/responsive/Data-and-Security-Responsibilities-of-the-Individual-Humanitarian-June-2023-md.png
+media/posts/8/responsive/Data-and-Security-Responsibilities-of-the-Individual-Humanitarian-June-2023-xl.png
+media/posts/8/responsive/Data-and-Security-Responsibilities-of-the-Individual-Humanitarian-June-2023-xs.png
+media/posts/9/How-Earth-Observation-Can-Enable-Anticipatory-Action-in-Humanitarian-Crises-cover-October-2022-2.jpg
+media/posts/9/responsive/How-Earth-Observation-Can-Enable-Anticipatory-Action-in-Humanitarian-Crises-cover-October-2022-2-2xl.jpg
+media/posts/9/responsive/How-Earth-Observation-Can-Enable-Anticipatory-Action-in-Humanitarian-Crises-cover-October-2022-2-md.jpg
+media/posts/9/responsive/How-Earth-Observation-Can-Enable-Anticipatory-Action-in-Humanitarian-Crises-cover-October-2022-2-xl.jpg
+media/posts/9/responsive/How-Earth-Observation-Can-Enable-Anticipatory-Action-in-Humanitarian-Crises-cover-October-2022-2-xs.jpg
+media/website/responsive/Andrej_reviewing_underside_of_Quantum_computer_July2019-2xl.jpg
+media/website/responsive/Andrej_reviewing_underside_of_Quantum_computer_July2019-lg.jpg
+media/website/responsive/Andrej_reviewing_underside_of_Quantum_computer_July2019-md.jpg
+media/website/responsive/Andrej_reviewing_underside_of_Quantum_computer_July2019-sm.jpg
+media/website/responsive/Andrej_reviewing_underside_of_Quantum_computer_July2019-xl.jpg
+media/website/responsive/Andrej_reviewing_underside_of_Quantum_computer_July2019-xs.jpg
+media/website/responsive/favicon-96x96-2xl.png
+media/website/responsive/favicon-96x96-lg.png
+media/website/responsive/favicon-96x96-md.png
+media/website/responsive/favicon-96x96-sm.png
+media/website/responsive/favicon-96x96-xl.png
+media/website/responsive/favicon-96x96-xs.png
