@@ -173,7 +173,7 @@ for d, slug in zip(recs, slugs):
     if not re.match(r'https?://(www\.)?veritythink\.com/', d['Paper URL']): read = d['Paper URL']
     else:
         m = re.search(r'href="([^"]+\.pdf)"', entry)
-        if m: read = m.group(1)
+        if m: read = html.unescape(m.group(1))
     text = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', entry)))
     sm_i = text.find('AI generated summary')
     desc = (text[sm_i + 20:sm_i + 200] if sm_i >= 0 else text[:200]).strip()
