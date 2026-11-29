@@ -25,7 +25,7 @@ for f in ('search.html',):
     if os.path.exists(os.path.join(dst, f)): os.remove(os.path.join(dst, f))
 # 3. copy the new site (tracked files of the preview repo)
 tracked = subprocess.check_output(['git', '-C', src, 'ls-files', '-z'], text=True).split('\0')
-skip = ('overlay/', '.github/workflows/import.yml', 'README.md')
+skip = ('overlay/', '.github/', 'README.md')
 copied = 0
 for t in tracked:
     if not t or t.startswith(skip) or t in skip: continue
@@ -67,9 +67,6 @@ urls.sort()
 open(os.path.join(dst, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join('<url><loc>%s</loc></url>\n' % u for u in urls) + '</urlset>\n')
 print('sitemap urls:', len(urls))
 open(os.path.join(dst, 'README.md'), 'w').write('# veritythink.com\n\nStatic site for veritythink.com. About page and cards update hourly from a private Google Doc and Sheet (.github/workflows/content.yml). Reading Room pages are built by tools/build.py. Old files that are no longer online show the "File not online" page (404.html + redirects.json). Git history keeps every old file.\n')
-wf = os.path.join(dst, '.github/workflows/content.yml')
-t = open(wf).read().replace("github.repository == 'veritythink/veritythink.github.io'", "github.repository == 'veritythink/veritythink'")
-open(wf, 'w').write(t)
 if not os.path.exists(os.path.join(dst, 'CNAME')): raise SystemExit('CNAME missing, abort')
 # 6. checks
 miss = [k for k in keep if not os.path.exists(os.path.join(dst, k))]
