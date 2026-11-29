@@ -22,7 +22,7 @@ CSS = rd(f'{HERE}/base.css') + '\n' + rd(f'{HERE}/extra.css')
 def nav(depth, cur):
     r = '../' * depth
     items = [('Home', r or './', 'home'), ('Blog', 'https://blog.veritythink.com/', 'blog'),
-             ('Papers', r + 'papers/', 'papers'), ('Workshop', 'https://workshop.veritythink.com/', 'workshop'),
+             ('Reading Room', r + 'papers/', 'papers'), ('Workshop', 'https://workshop.veritythink.com/', 'workshop'),
              ('About', r + 'about/', 'about'), ('Contact', r + 'contact/', 'contact')]
     links = ''.join(f'<a href="{h}"' + (' class="cur" aria-current="page"' if k == cur else '') + f'>{n}</a>' for n, h, k in items)
     return (f'<nav class="sans"><a class="brand" href="{r or "./"}">verity<span>&bull;</span>think</a>'
@@ -32,7 +32,7 @@ def nav(depth, cur):
 def footer(depth):
     r = '../' * depth
     return (f'<footer class="sans"><span>&copy; Andrej Verity &middot; verity&bull;think &middot; Humanitarian ideas. Technology. Possibility.</span>'
-            f'<div class="footLinks"><a href="https://blog.veritythink.com/">Blog</a><a href="{r}papers/">Papers</a>'
+            f'<div class="footLinks"><a href="https://blog.veritythink.com/">Blog</a><a href="{r}papers/">Reading Room</a>'
             f'<a href="https://workshop.veritythink.com/">Workshop</a><a href="{r}about/">About</a><a href="{r}contact/">Contact</a>'
             f'<a href="https://www.linkedin.com/in/andrejverity/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></footer>')
 
@@ -194,7 +194,7 @@ for d, slug in zip(recs, slugs):
             f'<h1 style="font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.15;margin-bottom:22px">{esc(title)}</h1>'
             f'<div class="entry">{entry}</div>'
             f'<p class="sans" style="margin-top:36px"><a href="../" style="border:0">&larr; Back to the Reading Room</a></p></article></main>')
-    page = shell(f'{title} | verity\u2022think', desc, 2, 'papers', body, hero=slim_hero(2, 'papers', 'The Reading Room', 'Good questions age <em>well.</em>'))
+    page = shell(f'{title} | verity\u2022think', desc, 2, 'papers', body, hero=slim_hero(2, 'papers', 'The Reading Room', 'Papers I have authored or co-authored.'))
     wr(f'{OUT}/papers/{slug}/index.html', page)
     papers_out.append((slug, coverp))
 print('paper pages:', len(papers_out))
@@ -223,7 +223,7 @@ t = t.replace("if(!/^https?:\\/\\/([^\\/]*\\.)?veritythink\\.com(\\/|$)/i.test(u
 t = t.replace("'./'+COVERS[sl].replace(/^\\//,'')+''", "'../'+encodeURI(COVERS[sl])", 1)
 t = t.replace('Every paper opens at its source.', 'Every paper has its own page, with the original description, the authors and a link to read it.')
 t = t.replace('Explore this paper \u2197', 'Open this paper \u2197')
-t = re.sub(r'<p class="sourceNote">.*?</p>', '<p class="sourceNote">This catalogue is maintained in a dedicated Google spreadsheet. Public summaries are labeled separately from full papers. Themes are editorial browsing aids. Covers and previews belong to the original publications. A saved catalogue is used if the live feed is unavailable.</p>', t, count=1, flags=re.S)
+t = re.sub(r'<p class="sourceNote">.*?</p>', '<p class="sourceNote">These are papers and reports I have authored or co-authored. This catalogue is maintained in a dedicated Google spreadsheet. Public summaries are labeled separately from full papers. Themes are editorial browsing aids. Covers and previews belong to the original publications. A saved catalogue is used if the live feed is unavailable.</p>', t, count=1, flags=re.S)
 # static cover images: swap to local copies
 def img_fix(m):
     return m.group(0)
@@ -254,7 +254,7 @@ about = ('<main><section class="band" style="border-top:0"><div class="in twocol
  '<span class="draftTag">Draft for Andrej to review</span>'
  '<p>I am a digital humanitarian, AI strategist and disaster responder with over 20 years of experience in international organizations.</p>'
  '<p>My work connects emerging technology with the practical realities of humanitarian response, from responsible AI to the information and tools people rely on during a crisis.</p>'
- '<p>This site is where my writing, ideas and experiments come together. My <a href="https://blog.veritythink.com/">blog</a> and <a href="../papers/">papers</a> explore the questions. My <a href="https://workshop.veritythink.com/">Workshop</a> puts some of them into practice.</p>'
+ '<p>This site is where my writing, ideas and experiments come together. My <a href="https://blog.veritythink.com/">blog</a> and <a href="../papers/">Reading Room</a> explore the questions. My <a href="https://workshop.veritythink.com/">Workshop</a> puts some of them into practice.</p>'
  '</div><blockquote>Technology changes. The human questions stick around.<small>The idea behind verity&bull;think</small></blockquote></div></section>'
  '<section class="band mist"><div class="in"><h2>What I work on</h2><div class="postGrid">'
  '<div class="postCard"><small>Responsible AI</small><b>How AI can help humanitarian organizations without putting people at risk.</b></div>'
@@ -280,14 +280,15 @@ cards = ''.join(f'<a class="postCard" href="{esc(l)}"><small>{esc(d)}</small><b>
 feat = [d for d in recs if d['Featured'].upper() == 'TRUE']
 shelf = [(slug_for(d), d['Title']) for d in (feat + [x for x in recs if x not in feat])]
 shelf = [(s, ti) for s, ti in shelf if cmap.get(s)][:5]
+FALLBACK_PILLS = ''.join(f'<a href="{u}">{t}</a>' for t,u in [('The Situation Room','https://workshop.veritythink.com/situation-room/'),('Humanitarian AI Jobs Over Time','https://workshop.veritythink.com/ai-jobs/'),('Flight price monitoring','https://workshop.veritythink.com/flight-watch/'),('Swimming Map','https://workshop.veritythink.com/swimming/'),('Humanitarian Key Figure Extraction','https://workshop.veritythink.com/key-figure-extraction/')])
 covers = ''.join(f'<a href="papers/{s}/"><img src="{urllib.parse.quote(cmap[s])}" alt="{esc(ti)}" loading="lazy"></a>' for s, ti in shelf)
 home = ('<main>'
  '<section class="band" id="blog" style="border-top:0"><div class="in"><p class="eyebrow sans">The blog</p><h2>Thinking out loud.</h2><p class="sub">Humanitarian ideas, technology and possibility. Notes and essays since 2011, now a few clicks from here.</p>'
  f'<div class="postGrid" id="posts">{cards}</div><a class="btn p sans" href="https://blog.veritythink.com/">Read the blog &rarr;</a></div></section>'
- '<section class="band mist" id="papers"><div class="in"><p class="eyebrow sans">The Reading Room</p><h2>Good questions age well.</h2><p class="sub">51 papers and reports on technology, information and humanitarian action. Each one has its own page with the original description, the authors and the paper itself.</p>'
+ '<section class="band mist" id="papers"><div class="in"><p class="eyebrow sans">The Reading Room</p><h2>Good questions age well.</h2><p class="sub">51 papers and reports I have authored or co-authored, on technology, information and humanitarian action. Each one has its own page with the original description, the authors and the paper itself.</p>'
  f'<div class="covers">{covers}</div><a class="btn p sans" href="papers/">Enter the Reading Room &rarr;</a></div></section>'
  '<section class="band dark" id="workshop"><div class="in"><p class="eyebrow sans">The Workshop</p><h2>Small sites. Big curiosity.</h2><p class="sub">What happens when an idea can become something you can actually click, starting with a WhatsApp message? A growing collection of small sites, useful tools and experiments, built with my Instinct Agent.</p>'
- '<div class="pills"><a href="https://workshop.veritythink.com/situation-room/">Situation Room</a><a href="https://workshop.veritythink.com/ai-jobs/">AI jobs over time</a><a href="https://workshop.veritythink.com/flight-watch/">Flight watch</a><a href="https://workshop.veritythink.com/swimming/">Swim map</a><a href="https://workshop.veritythink.com/key-figure-extraction/">Key figure extraction</a></div>'
+ '<div class="pills" id="wsPills">'+FALLBACK_PILLS+'</div>'
  '<a class="btn p sans" href="https://workshop.veritythink.com/">Open the Workshop &rarr;</a></div></section>'
  '<section class="band" id="about"><div class="in twocol"><div><p class="eyebrow sans">About</p><h2>Hello, I&rsquo;m Andrej.</h2></div><div><p>I am a digital humanitarian, AI strategist and disaster responder with over 20 years of experience in international organizations. My work connects emerging technology with the practical realities of humanitarian response.</p><p><a class="btn p sans" href="about/">More about me &rarr;</a> &nbsp; <a class="btn g sans" style="border-color:#17181e;color:#17181e" href="contact/">Get in touch</a></p></div></div></section>'
  '</main>')
@@ -295,13 +296,19 @@ hero = ('<header class="hero"><div aria-hidden="true" class="orb"></div>' + nav(
  '<div class="heroLayout"><div class="heroText"><p class="eyebrow sans">Andrej Verity</p><h1 class="big">Humanitarian ideas. <em>Technology.</em> Possibility.</h1>'
  '<p class="lede">Writing, papers and experiments on how technology meets the practical realities of humanitarian response. Read, explore, and if something sparks an idea, let&rsquo;s start working.</p>'
  '<div class="cta sans"><a class="btn p" href="#blog">Start reading &darr;</a><a class="btn g" href="contact/">Get in touch</a></div></div></div></header>'
- '<div aria-hidden="true" class="ticker sans"><div>Blog  &bull;  Papers  &bull;  Workshop  &bull;  About  &bull;  Blog  &bull;  Papers  &bull;  Workshop  &bull;  About  &bull;  Blog  &bull;  Papers  &bull;  Workshop  &bull;  About  &bull;  </div></div>')
+ '<div aria-hidden="true" class="ticker sans"><div>Blog  &bull;  Reading Room  &bull;  Workshop  &bull;  About  &bull;  Blog  &bull;  Reading Room  &bull;  Workshop  &bull;  About  &bull;  Blog  &bull;  Reading Room  &bull;  Workshop  &bull;  About  &bull;  </div></div>')
+
+pills = ("<script>fetch('https://docs.google.com/spreadsheets/d/e/2PACX-1vQVtdbSc09089D-KjpwY4M0SNSwhtGzjnvCcByS4VaCC5CJKxGB4KyRVuFSfiu09iwZjoN4zrYFEauj/pub?gid=990643714&single=true&output=csv').then(r=>r.text()).then(t=>{"
+ "const rows=[];let row=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='\"'){if(t[i+1]=='\"'){f+='\"';i++}else q=false}else f+=c}else if(c=='\"')q=true;else if(c==','){row.push(f);f=''}else if(c=='\\n'){row.push(f);rows.push(row);row=[];f=''}else if(c!='\\r')f+=c}"
+ "if(f||row.length){row.push(f);rows.push(row)}"
+ "const sel=rows.slice(1).filter(r=>/^(true|yes|x)$/i.test((r[6]||'').trim())&&r[0]&&r[3]).sort((a,b)=>(parseFloat(a[7])||999)-(parseFloat(b[7])||999));"
+ "if(!sel.length)return;const box=document.getElementById('wsPills');box.innerHTML='';sel.forEach(r=>{const a=document.createElement('a');a.href=r[3];a.textContent=r[0];box.appendChild(a)})}).catch(()=>{})</script>")
 live = ("<script>fetch('https://blog.veritythink.com/feed.xml').then(r=>r.text()).then(x=>{const d=new DOMParser().parseFromString(x,'text/xml');"
         "const items=[...d.querySelectorAll('item')].slice(0,3);if(!items.length)return;const box=document.getElementById('posts');box.replaceChildren(...items.map(i=>{"
         "const a=document.createElement('a');a.className='postCard';a.href=i.querySelector('link').textContent;const s=document.createElement('small');"
         "s.textContent=new Date(i.querySelector('pubDate').textContent).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});"
         "const b=document.createElement('b');b.textContent=i.querySelector('title').textContent;a.append(s,b);return a}))}).catch(()=>{})</script>")
-wr(f'{OUT}/index.html', shell('verity\u2022think | Andrej Verity', 'Humanitarian ideas. Technology. Possibility. Writing, papers and experiments by Andrej Verity.', 0, 'home', home + live, hero=hero))
+wr(f'{OUT}/index.html', shell('verity\u2022think | Andrej Verity', 'Humanitarian ideas. Technology. Possibility. Writing, papers and experiments by Andrej Verity.', 0, 'home', home + live + pills, hero=hero))
 
 # ---------- redirect stubs for old URLs ----------
 def stub(old, new):
